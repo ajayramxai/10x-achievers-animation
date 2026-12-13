@@ -1,11 +1,12 @@
-# Different Century: cinematic 2D animation with Claude Code
+# 10X Achievers animation: cinematic 2D Shorts with Claude Code
 
 A **Claude Code skill** plus the **Remotion code** behind it that turns a script into a cinematic 2D animated Short:
 lit flat-vector characters with real expressions, constant camera moves, whip-pan transitions, word-timed captions
 and one warm narrator. Everything is drawn in code (SVG in React), with no stock footage and no AI images.
 
-I use it for my faceless explainer channel, Different Century. This repo has the style skill and the full source of
-one finished Short, "Why one firing squad rifle has a fake bullet".
+This is the animation style of **10X Achievers**, my own brand and 80K-follower theme page
+([Instagram @10xachievers](https://www.instagram.com/10xachievers/) · [YouTube @10xachievers](https://www.youtube.com/@10xachievers)).
+The repo has the style skill and the full source of one finished Short, "Why one firing squad rifle has a fake bullet".
 
 ![Character sheet and style frames](docs/previews/style-frames.jpg)
 
@@ -17,7 +18,7 @@ Silent preview of the whole Short: [`docs/previews/s04-silent-preview.mp4`](docs
 
 | Path | What it is |
 |---|---|
-| `skill/different-century-style/SKILL.md` | The Claude Code skill: look, lighting, palette, characters, motion, captions, script structure, voice and workflow rules |
+| `skill/10x-achievers-animation-style/SKILL.md` | The Claude Code skill: look, lighting, palette, characters, motion, captions, script structure, voice and workflow rules |
 | `remotion/src/s04/Cast.tsx` | The character system: `Head`, `Bust` and `Aimer` built from layered SVG with key light, shadow side and rim light, 7 expressions and automatic blinks |
 | `remotion/src/s04/Frames.tsx` | Character sheet, three style frames, film grain, vignette, caption block |
 | `remotion/src/s04/Short.tsx` | The full 34-second Short: 19 shots, camera moves, whip pans, screen shake, captions driven by word timings |
@@ -39,8 +40,8 @@ Claude Code does the scripting, fact-checking, character and shot code and the r
 ## Run it
 
 ```bash
-git clone https://github.com/ajayramxai/different-century-animation.git
-cd different-century-animation/remotion
+git clone https://github.com/ajayramxai/10x-achievers-animation.git
+cd 10x-achievers-animation/remotion
 npm install
 npm run studio     # open Remotion Studio and scrub through the Short
 npm run stills     # render the character sheet and style frames to out/
@@ -52,7 +53,7 @@ and set `AUDIO.on` to `true` in `Short.tsx`.
 
 ## Use the skill
 
-Copy `skill/different-century-style` into `~/.claude/skills/` and ask Claude Code for "a Different Century style Short about …".
+Copy `skill/10x-achievers-animation-style` into `~/.claude/skills/` and ask Claude Code for "a 10X Achievers style Short about …".
 
 ## Licence
 

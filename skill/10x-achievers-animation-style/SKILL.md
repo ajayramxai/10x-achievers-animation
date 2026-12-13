@@ -1,9 +1,9 @@
 ---
-name: different-century-style
-description: "Use when scripting, designing, animating, voicing or packaging a cinematic 2D animated explainer (YouTube Short or long video) in the Different Century style: lit flat-vector characters, constant camera motion, whip transitions, word-timed captions, one warm narrator."
+name: 10x-achievers-animation-style
+description: "Use when scripting, designing, animating, voicing or packaging a cinematic 2D animated explainer (YouTube Short or long video) in the 10X Achievers animation style: lit flat-vector characters, constant camera motion, whip transitions, word-timed captions, one warm narrator."
 ---
 
-# Different Century: animated explainer style
+# 10X Achievers: animated explainer style
 
 The look comes from the firing-squad Short ("Why One Firing Squad Rifle Has a Fake Bullet"): cinematic 2D flat-vector
 with painted light and realistic, expressive characters. The working Remotion code for that Short is in `remotion/`
