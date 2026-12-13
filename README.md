@@ -20,7 +20,7 @@ Silent preview of the whole Short: [`docs/previews/s04-silent-preview.mp4`](docs
 | `skill/different-century-style/SKILL.md` | The Claude Code skill: look, lighting, palette, characters, motion, captions, script structure, voice and workflow rules |
 | `remotion/src/s04/Cast.tsx` | The character system: `Head`, `Bust` and `Aimer` built from layered SVG with key light, shadow side and rim light, 7 expressions and automatic blinks |
 | `remotion/src/s04/Frames.tsx` | Character sheet, three style frames, film grain, vignette, caption block |
-| `remotion/src/s04/Short.tsx` | The full 34-second Short: 20+ shots, camera moves, whip pans, screen shake, captions driven by word timings |
+| `remotion/src/s04/Short.tsx` | The full 34-second Short: 19 shots, camera moves, whip pans, screen shake, captions driven by word timings |
 | `remotion/src/theme.ts` | Palette, fonts and helpers |
 | `remotion/public/s04/words-tight.json` | Word-level timings that drive the captions |
 
